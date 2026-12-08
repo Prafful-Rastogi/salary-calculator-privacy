@@ -1,11 +1,13 @@
-# Salary Calculator — privacy policy
+# StaffKart: legal documents
 
-This repository exists for one reason: to host the privacy policy for the
-**Salary Calculator** Android and iOS app at a permanent public URL, as the
-Google Play Store and the Apple App Store both require.
+The public home of StaffKart's legal documents, for the Google Play Store, the Apple App Store and
+anyone who wants to read them. StaffKart is a staff attendance, leave and salary app for shops in
+India, run by Prafful Rastogi.
 
-Live at <https://prafful-rastogi.github.io/salary-calculator-privacy/>
+- Privacy Notice: <https://prafful-rastogi.github.io/salary-calculator-privacy/> (also [in Hindi](https://prafful-rastogi.github.io/salary-calculator-privacy/privacy-hi.html))
+- Terms of Service: <https://prafful-rastogi.github.io/salary-calculator-privacy/terms.html>
+- Delete your account and data: <https://prafful-rastogi.github.io/salary-calculator-privacy/delete-account.html>
+- Help, complaints and grievances: <https://prafful-rastogi.github.io/salary-calculator-privacy/grievance.html>
 
-The app's source code is not here.
-
-Contact: gadgetzila02@gmail.com
+These pages are generated from the app's source (`legal/` and `scripts/build-legal.mjs`), so edit
+them there, not here. Contact: gadgetzila02@gmail.com
